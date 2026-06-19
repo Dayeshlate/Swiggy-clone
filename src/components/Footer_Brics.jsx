@@ -25,11 +25,16 @@ function Footer_Brics() {
             <div className='mb-4 text-2xl font-bold text-black sm:text-3xl'>
               {items.title}
             </div>
-            <div className='flex flex-wrap gap-4'>
+            <div className='grid gap-4 sm:grid-cols-2 lg:grid-cols-3'>
               {citiesToRender.map((city, cityIndex) => (
-                <div key={cityIndex} className='flex h-12 w-full items-center justify-center rounded-[10px] border-2 border-gray-900 px-4 text-center text-gray-800 sm:w-60'>
+                <a
+                  key={cityIndex}
+                  href='#'
+                  onClick={(event) => event.preventDefault()}
+                  className='flex min-h-12 items-center justify-center rounded-[10px] border-2 border-gray-900 px-4 py-3 text-center text-gray-800 transition-colors hover:border-orange-500 hover:text-orange-600'
+                >
                   {items.des} {city}
-                </div>
+                </a>
               ))}
               {items.cities.length > visibleCityCount && (
                 <button className='flex h-12 w-full items-center justify-center rounded-[10px] border-2 border-gray-900 px-4 text-orange-600 sm:w-60' onClick={() => Expanded_val(index)}>

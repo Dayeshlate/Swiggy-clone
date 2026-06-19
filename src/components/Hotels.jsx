@@ -32,23 +32,29 @@ function Hotels() {
         {
          hotels.map((item,index)=> (
           // 90% one image shift
-        <div key={index} className='h-1/2 shrink-0 m-3 w-72 overflow-hidden transition-transform duration-300 select-none sm:m-4 sm:w-80' style={{ transform: `translateX(-${count}px)` }}>
-          <div className='flex relative'>
-            <img className='z-0 h-44 w-full select-none rounded-t-2xl object-cover sm:h-50' src={item.image} alt="" draggable='false' />
+        <a
+          key={index}
+          href='#'
+          onClick={(event) => event.preventDefault()}
+          className='h-1/2 shrink-0 m-3 w-72 overflow-hidden rounded-2xl transition-transform duration-300 select-none sm:m-4 sm:w-80'
+          style={{ transform: `translateX(-${count}px)` }}
+        >
+          <div className='relative flex'>
+            <img className='z-0 h-44 w-full select-none rounded-t-2xl object-cover sm:h-50' src={item.image} alt={item.name} draggable='false' />
             <div className='absolute inset-0 z-10 bg-linear-to-b to-gray-900 from-70% '></div>
             <div className='absolute bottom-3 left-3 z-30 w-full text-lg font-extrabold text-white sm:text-[20px]'>{item.name}</div>
           </div>
-          <div>
+          <div className='rounded-b-2xl border border-t-0 border-gray-200 bg-white p-3'>
             <div className='flex gap-3 text-sm sm:text-base'>
                 <div>{item.des}</div>
-                <div className='ml-auto'>800 for two</div>
+                <div className='ml-auto'>{item.value}</div>
             </div>
             <div className='flex gap-3 text-sm text-gray-600 sm:text-base'>
                 <div>{item.location}</div>
                 <div className='ml-auto '>{item.Distance}</div>
             </div>
           </div>
-        </div>
+        </a>
         )) 
         }
       </div>

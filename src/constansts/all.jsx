@@ -138,4 +138,15 @@ export const Brics = [
         des: "Order grocery delivery in ",
        cities: ["Mumbai", "Thane", "Benglure", "chennai", "Pune","Hydrabad","Kolkata","Jaipur","Gurgoan"]
     }
-]        
+]  
+
+
+export const Footer_items = [
+    {
+        Company : ["About Us", "Swiggy Corporate","Careers","Team","Swiggy one","Swiggy instamart","Swiggy Dineout","Minis","Pyng"],
+        Contact_us : ["Help & Support","Partner with us","Ride with us"],
+        Legal : ["Terms & Conditions","Cookie Policy", "private Policy"],
+        Available_in : ["Banglore","Gurgoan","Hyderabad","delhi","Mumbai","Pune"],
+        Life_at_Swiggy : ["Explore with Swiggy","Swiggy News","Snackables"]
+    }
+]

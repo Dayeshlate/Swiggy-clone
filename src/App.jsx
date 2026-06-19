@@ -4,6 +4,7 @@ import FoodItems from './components/Food_Items'
 import Groseries from './components/Groseries'
 import Hotels from './components/Hotels'
 import Get_app from './components/Get_app'
+import Footer from './components/Footer'
 import Footer_Brics from './components/Footer_Brics'
 function App() {
   return (
@@ -14,6 +15,7 @@ function App() {
       <Hotels></Hotels>
       <Get_app></Get_app>
       <Footer_Brics></Footer_Brics>
+      <Footer></Footer>
     </div>
   )
 }

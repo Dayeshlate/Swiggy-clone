@@ -33,7 +33,7 @@ function Groseries() {
          groceries.map((item,index)=> (
           // 90% one image shift
         <div key={index} className='h-1/2 shrink-0 m-3 w-28 overflow-hidden transition-transform duration-300 select-none sm:m-4 sm:w-36 md:w-40' style={{ transform: `translateX(-${count}px)` }}>
-          <div><img className='h-28 w-full select-none rounded-[10px] object-cover sm:h-32 md:h-40' src={item.image} alt="" draggable='false' /></div>
+          <a href=''><img className='h-28 w-full select-none rounded-[10px] object-cover sm:h-32 md:h-40' src={item.image} alt="" draggable='false' /></a>
           <div className='mt-2 text-sm sm:text-base'>{item.name}</div>
         </div>
         )) 

@@ -36,7 +36,7 @@ function FoodItems() {
          food.map((item,index)=> (
           // 90% one image shift
         <div key={index} className='h-1/2 shrink-0 m-1 w-28 overflow-hidden transition-transform duration-300 select-none sm:w-36 md:w-40' style={{ transform: `translateX(-${count}px)` }}>
-          <img className='h-28 w-full select-none object-cover sm:h-32 md:h-40' src={item.image} alt="" draggable='false' />
+          <a href=''><img className='h-28 w-full select-none object-cover sm:h-32 md:h-40' src={item.image} alt="" draggable='false' /></a>
           <div className='ml-4 text-sm sm:ml-10 sm:text-base md:ml-14'>{item.name}</div>
         </div>
         )) 

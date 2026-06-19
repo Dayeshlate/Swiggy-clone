@@ -19,20 +19,20 @@ function Dashboard() {
         {/* rightSide image */}
         <img className="absolute right-0 top-1/2 hidden h-96 -translate-y-1/2 lg:block xl:h-140" src={sushiImage} alt="" />
         {/* navbar */}
-        <nav className="mx-auto flex w-full max-w-7xl flex-col items-center justify-between gap-3 border-white text-white sm:flex-row sm:flex-wrap">
-          <div className="flex w-full justify-center sm:w-auto sm:justify-start">
+        <nav className="mx-auto flex w-full max-w-7xl flex-nowrap items-center gap-3 overflow-x-auto border-white text-white sm:justify-between sm:overflow-visible">
+          <div className="flex shrink-0 w-auto justify-center sm:justify-start">
             <img className="h-14 sm:h-16" src={icon} alt="" />
           </div>
-          <button className="hidden h-12 w-fit bg-transparent font-medium sm:block">
+          <a href="" className="hidden h-12 w-fit bg-transparent mt-5 font-medium sm:block">
             Swiggy Corporate
-          </button>
-          <button className="hidden h-12 w-fit font-medium sm:block">Partner with us</button>
-          <button className="hidden h-12 w-40 rounded-2xl border-2 border-white bg-transparent font-medium sm:block">
+          </a>
+          <a href="" className="hidden h-12 w-fit mt-5 font-medium sm:block">Partner with us</a>
+          <a href="" className="flex h-12 w-fit items-center rounded-2xl border-2 border-white bg-transparent px-4 font-medium sm:px-6">
             Get the app
-          </button>
-          <button className="h-12 w-full max-w-40 rounded-2xl bg-black font-medium sm:w-40">
+          </a>
+          <a href="" className="flex h-12 w-fit items-center rounded-2xl bg-black px-5 font-medium">
             Sign in
-          </button>
+          </a>
         </nav>
 
         {/* midDiv */}
@@ -70,7 +70,7 @@ function Dashboard() {
               <h3 className="text-2xl font-extrabold text-zinc-800">{item.mainHeading}</h3>
               <h5 className="text-zinc-600 font-bold">{item.secondaryHeading}</h5>
               <h6 className=" text-orange-600 mt-3 font-bold">{item.offerHeading}</h6>
-              <BiRightArrowCircle className="mt-10 size-10 rounded-full border-none bg-orange-500 text-white"/>
+              <a href=""><BiRightArrowCircle className="mt-10 size-10 rounded-full border-none bg-orange-500 text-white"/></a>
               <img className="absolute bottom-0 right-0 h-20 w-20 sm:h-24 sm:w-24" src={item.image} alt="" />
             </div>
           ))}
